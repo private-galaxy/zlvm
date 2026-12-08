@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use zlvm in your work, please cite it as below."
+authors:
+  - family-names: ZENG
+    given-names: Guangquan
+    email: guangquan.zeng@outlook.com
+title: "zlvm: tools for the SDSS-V Local Volume Mapper"
+license: MIT
+repository-code: "https://github.com/private-galaxy/zlvm"
